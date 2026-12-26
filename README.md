@@ -52,7 +52,7 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![ClickHouse](https://img.shields.io/badge/-ClickHouse-18191B?style=flat-square&logo=clickhouse&logoColor=FFCC01)
 ![BigQuery](https://img.shields.io/badge/-BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
-![Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fkuldeep27396%2Fkuldeep27396%2Fmaster%2Ficons%2Fredshift.svg)
+![Redshift](https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/badges/redshift.svg)
 
 **AI / LLM**  
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
@@ -60,7 +60,7 @@
 ![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
 **Cloud & Infra**  
-![AWS](https://img.shields.io/badge/AWS-252F3E?style=flat-square&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fkuldeep27396%2Fkuldeep27396%2Fmaster%2Ficons%2Faws.svg)
+![AWS](https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/badges/aws.svg)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -69,7 +69,7 @@
 
 ## 🔗 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fkuldeep27396%2Fkuldeep27396%2Fmaster%2Ficons%2Flinkedin.svg)](https://linkedin.com/in/kuldeep27396)
+[![LinkedIn](https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/badges/linkedin.svg)](https://linkedin.com/in/kuldeep27396)
 [![Portfolio](https://img.shields.io/badge/Portfolio-kuldeep--pal-blue?style=flat-square)](https://kuldeep-pal.in/)
 [![X](https://img.shields.io/badge/X-@kuldeep27396-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/kuldeep27396)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://kuldeep27396.medium.com/)
