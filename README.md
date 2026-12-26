@@ -32,53 +32,14 @@
 
 ---
 
-## 🔧 Tech Stack
+## 🛠️ Skills
 
-<div align="center"><b>Languages</b></div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/python.svg" alt="Python" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/java.svg" alt="Java" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/scala.svg" alt="Scala" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/typescript.svg" alt="TypeScript" width="100" />
-</div>
-
-<div align="center"><b>Backend & APIs</b></div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/fastapi.svg" alt="FastAPI" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/springboot.svg" alt="Spring Boot" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/nextdotjs.svg" alt="Next.js" width="100" />
-</div>
-
-<div align="center"><b>Data</b></div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/kafka.svg" alt="Kafka" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/apachespark.svg" alt="Spark" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/apacheairflow.svg" alt="Airflow" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/postgresql.svg" alt="PostgreSQL" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/clickhouse.svg" alt="ClickHouse" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/bigquery.svg" alt="BigQuery" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/redshift.svg" alt="Redshift" width="100" />
-</div>
-
-<div align="center"><b>AI / LLM</b></div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/langgraph.svg" alt="LangGraph" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/langchain.svg" alt="LangChain" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/pydantic.svg" alt="Pydantic" width="100" />
-</div>
-
-<div align="center"><b>Cloud & Infra</b></div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/aws.svg" alt="AWS" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/googlecloud.svg" alt="GCP" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/docker.svg" alt="Docker" width="100" /> 
-<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/kubernetes.svg" alt="Kubernetes" width="100" />
-</div>
+- **Programming:** Python, SQL, Java, Scala
+- **Backend & Databases:** Spring Boot, FastAPI, Microservices, REST APIs, PostgreSQL, Azure SQL, AlloyDB
+- **Architecture & Security:** Distributed Systems, API Design, Event-Driven, Data Modeling, RBAC, Observability
+- **Agentic AI:** Pydantic AI, MCP, RAG, Multi-Agent Orchestration, LLM Evals, Vector Search (pgvector, FAISS)
+- **Data Engineering:** Apache Spark, Apache Kafka, Airflow, Iceberg, Batch ETL, Spark Structured Streaming
+- **Cloud & Infra:** GCP (BigQuery, Dataproc, GCS, IAM), AWS (S3, EMR, Redshift), Docker, Kubernetes, Liquibase
 
 ---
 
