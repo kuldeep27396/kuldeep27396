@@ -34,36 +34,51 @@
 
 ## 🔧 Tech Stack
 
-**Languages**  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Scala](https://img.shields.io/badge/-Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+**Languages**
 
-**Backend & APIs**  
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+<div align="center">
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/python.svg" alt="Python" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/java.svg" alt="Java" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/scala.svg" alt="Scala" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/typescript.svg" alt="TypeScript" width="100" />
+</div>
 
-**Data**  
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
-![Airflow](https://img.shields.io/badge/-Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/-ClickHouse-18191B?style=flat-square&logo=clickhouse&logoColor=FFCC01)
-![BigQuery](https://img.shields.io/badge/-BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
-![Redshift](https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/badges/redshift.svg)
+**Backend & APIs**
 
-**AI / LLM**  
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-412991?style=flat-square&logo=langchain&logoColor=white)
-![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+<div align="center">
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/fastapi.svg" alt="FastAPI" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/springboot.svg" alt="Spring Boot" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/nextdotjs.svg" alt="Next.js" width="100" />
+</div>
 
-**Cloud & Infra**  
-![AWS](https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/badges/aws.svg)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+**Data**
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/kafka.svg" alt="Kafka" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/apachespark.svg" alt="Spark" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/apacheairflow.svg" alt="Airflow" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/postgresql.svg" alt="PostgreSQL" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/clickhouse.svg" alt="ClickHouse" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/bigquery.svg" alt="BigQuery" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/redshift.svg" alt="Redshift" width="100" />
+</div>
+
+**AI / LLM**
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/langgraph.svg" alt="LangGraph" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/langchain.svg" alt="LangChain" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/pydantic.svg" alt="Pydantic" width="100" />
+</div>
+
+**Cloud & Infra**
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/aws.svg" alt="AWS" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/googlecloud.svg" alt="GCP" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/docker.svg" alt="Docker" width="100" /> 
+<img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/kubernetes.svg" alt="Kubernetes" width="100" />
+</div>
 
 ---
 
