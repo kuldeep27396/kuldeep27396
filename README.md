@@ -1,24 +1,22 @@
 # Hi, I'm Kuldeep Pal 👋
 
-📍 **India** | 💼 **Senior Software Engineer @ Walmart Global Tech** — Backend · AI · Data
+📍 **India** | 💼 **Senior Software Engineer @ Walmart Global Tech** — Backend, AI & Data
 
-> 8+ years building production data platforms, AI systems, and scalable backend services.
+> 8+ years building production software across backend, AI & data.
 
 ✍️ I also write [**Software & AI Engineering**](https://www.linkedin.com/newsletters/software-ai-engineering-6983848189787271168/) — 12k+ views on backend, AI and distributed systems.
 
 ---
 
-## 🚀 Shipped & live
+## 🔥 Featured Projects
 
-- 🛡️ **[StaffReview](https://github.com/kuldeep27396/pr-review-agent)** — a GitHub App that reviews pull requests on the lines you changed. Fastest observed review: **10 seconds**. MIT, self-hostable, 127 tests. [Website](https://staffreview-ai.vercel.app) · [Install](https://github.com/apps/staffreview)
-- 💸 **[Paisa](https://github.com/kuldeep27396/paisa-android-app)** — offline expense tracking & bill splitting for Android. Voice and OCR in, on-device AI fills the gaps, and it never invents a rupee. [Website](https://paisa-pals.vercel.app)
+> ⭐ **[StaffReview](https://github.com/kuldeep27396/pr-review-agent)** — a GitHub App that reviews pull requests on the lines you changed. Fastest observed review: **10 seconds**. MIT, self-hostable, 127 tests. [Website](https://staffreview-ai.vercel.app) · [Install](https://github.com/apps/staffreview)
+>
+> 💸 **[Paisa](https://github.com/kuldeep27396/paisa-android-app)** — offline expense tracking & bill splitting for Android. Voice and OCR in, on-device AI fills the gaps, and it never invents a rupee. [Website](https://paisa-pals.vercel.app)
+>
+> 💬 **[aigenius-ticketing](https://github.com/kuldeep27396/aigenius-ticketing)** — AI-powered support desk: RAG answers, real-time SLA tracking, Groq/OpenAI/Z.AI with fallback. [Live docs](https://aigenius-ticketing.onrender.com/docs)
+
 - 🎬 **[youtube-summary-with-perplexity-extension](https://github.com/kuldeep27396/youtube-summary-with-perplexity-extension)** — TLDR any YouTube video in one click. **80+ installs, ~83% retention** on the [Chrome Web Store](https://chromewebstore.google.com/detail/youtube-to-perplexity-ai/jgoiaakanloefcjgaecbmmifbnhecppl)
-- 💬 **[aigenius-ticketing](https://github.com/kuldeep27396/aigenius-ticketing)** — AI-powered support desk: RAG answers, real-time SLA tracking, Groq/OpenAI/Z.AI with fallback. [Live docs](https://aigenius-ticketing.onrender.com/docs)
-
----
-
-## 🧱 Backend & data engineering
-
 - 🔍 **[nucleus-search-engine](https://github.com/kuldeep27396/nucleus-search-engine)** — self-hosted enterprise AI search: PostgreSQL row-level security, hybrid full-text + pgvector retrieval, answers that cite their sources.
 - 🔮 **[agentic-rag](https://github.com/kuldeep27396/agentic-rag)** — RAG that actually thinks before answering | Streamlit, AI search | [Demo](https://agentic-rag-demo-kuldeep.streamlit.app/)
 - 📡 **[RealTime-ECommerce-Analytics-Flink](https://github.com/kuldeep27396/RealTime-ECommerce-Analytics-Flink)** — ~10,000 events/sec flowing from Kafka into ClickHouse.
