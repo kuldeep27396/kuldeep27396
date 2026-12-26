@@ -13,7 +13,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kuldeep27396/pr-review-agent"><img src="https://raw.githubusercontent.com/kuldeep27396/pr-review-agent/HEAD/pr_review_agent/static/assets/hero-studio.jpg" alt="StaffReview" width="320" /></a>
+      <a href="https://github.com/kuldeep27396/pr-review-agent"><img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/staffreview-card.jpg" alt="StaffReview" width="320" /></a>
       <sub><br/><strong>⭐ <a href="https://github.com/kuldeep27396/pr-review-agent">StaffReview</a></strong> — a GitHub App that reviews pull requests on the lines you changed. Live review in ~6 seconds end to end; 18/18 offline evals; MIT.<br/><a href="https://staffreview-ai.vercel.app">Website</a> · <a href="https://github.com/apps/staffreview">Install</a></sub>
     </td>
     <td width="50%" valign="top">
