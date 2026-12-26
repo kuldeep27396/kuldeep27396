@@ -34,7 +34,7 @@
 
 ## 🔧 Tech Stack
 
-**Languages**
+<div align="center"><b>Languages</b></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/python.svg" alt="Python" width="100" /> 
@@ -43,7 +43,7 @@
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/typescript.svg" alt="TypeScript" width="100" />
 </div>
 
-**Backend & APIs**
+<div align="center"><b>Backend & APIs</b></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/fastapi.svg" alt="FastAPI" width="100" /> 
@@ -51,7 +51,7 @@
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/nextdotjs.svg" alt="Next.js" width="100" />
 </div>
 
-**Data**
+<div align="center"><b>Data</b></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/kafka.svg" alt="Kafka" width="100" /> 
@@ -63,7 +63,7 @@
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/redshift.svg" alt="Redshift" width="100" />
 </div>
 
-**AI / LLM**
+<div align="center"><b>AI / LLM</b></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/langgraph.svg" alt="LangGraph" width="100" /> 
@@ -71,7 +71,7 @@
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/pydantic.svg" alt="Pydantic" width="100" />
 </div>
 
-**Cloud & Infra**
+<div align="center"><b>Cloud & Infra</b></div>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/tech/aws.svg" alt="AWS" width="100" /> 
