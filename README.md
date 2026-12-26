@@ -34,12 +34,12 @@
 
 ## 🛠️ Skills
 
-- **Programming:** Python, SQL, Java, Scala
-- **Backend & Databases:** Spring Boot, FastAPI, Microservices, REST APIs, PostgreSQL, Azure SQL, AlloyDB
-- **Architecture & Security:** Distributed Systems, API Design, Event-Driven, Data Modeling, RBAC, Observability
-- **Agentic AI:** Pydantic AI, MCP, RAG, Multi-Agent Orchestration, LLM Evals, Vector Search (pgvector, FAISS)
-- **Data Engineering:** Apache Spark, Apache Kafka, Airflow, Iceberg, Batch ETL, Spark Structured Streaming
-- **Cloud & Infra:** GCP (BigQuery, Dataproc, GCS, IAM), AWS (S3, EMR, Redshift), Docker, Kubernetes, Liquibase
+- <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/python.svg" width="20" alt="" /> **Programming:** Python, SQL, Java, Scala
+- <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/fastapi.svg" width="20" alt="" /> **Backend & Databases:** Spring Boot, FastAPI, Microservices, REST APIs, PostgreSQL, Azure SQL, AlloyDB
+- <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/openapi.svg" width="20" alt="" /> **Architecture & Security:** Distributed Systems, API Design, Event-Driven, Data Modeling, RBAC, Observability
+- <img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/pydantic.svg" width="20" alt="" /> **Agentic AI:** Pydantic AI, MCP, RAG, Multi-Agent Orchestration, LLM Evals, Vector Search (pgvector, FAISS)
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/kafka-white.svg" /><img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/kafka.svg" width="20" alt="" /></picture> **Data Engineering:** Apache Spark, Apache Kafka, Airflow, Iceberg, Batch ETL, Spark Structured Streaming
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/aws-white.svg" /><img src="https://raw.githubusercontent.com/kuldeep27396/kuldeep27396/master/assets/icons/aws.svg" width="22" alt="" /></picture> **Cloud & Infra:** GCP (BigQuery, Dataproc, GCS, IAM), AWS (S3, EMR, Redshift), Docker, Kubernetes, Liquibase
 
 ---
 
